@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-quiet-pika-28-9142-phone-dies-at-1-one-20261211-0jcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-line joke entry for the make.fun bounty: phone dies at 1%.",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
